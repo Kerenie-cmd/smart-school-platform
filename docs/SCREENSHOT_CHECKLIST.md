@@ -1,6 +1,6 @@
 # Screenshot Checklist for Submission
 
-Run `npm run dev`, open **http://localhost:3000**, and capture these screenshots (full page or desktop 1366×768+, plus at least two mobile views). Save them in a `screenshots/` folder next to your project or in your report document.
+All 16 screenshots below are already captured in the project's **`screenshots/`** folder (`01-homepage.png` through `16-mobile-view.png`). Desktop views are full-page PNGs; the mobile view is 390×844 px. Follow the steps below only if you want to retake them with your own student/admin details.
 
 | # | Page | What to show |
 | --- | --- | --- |
@@ -48,4 +48,6 @@ Run `npm run dev`, open **http://localhost:3000**, and capture these screenshots
 16-mobile-view.png
 ```
 
-`docs/TECHNICAL_REPORT.pdf` is the 5-page report without screenshots. For your final submission, either insert the most important 8–10 screenshots into the report (homepage, dashboard, subjects, lesson, materials, quiz, results, progress, admin dashboard, mobile) using Word/Google Docs, or submit the PDF together with a `screenshots/` folder containing all 16 images.
+`docs/TECHNICAL_REPORT.pdf` is the 5-page report without screenshots. For your final submission, either insert the most important 8–10 images from `screenshots/` into the report (homepage, dashboard, subjects, lesson, materials, quiz, results, progress, admin dashboard, mobile) using Word/Google Docs, or submit the PDF together with the `screenshots/` folder.
+
+The saved captures use a sample student account (`Jane Uwimana`) and a sample administrator account (`School Administrator`) created in the dev browser's `localStorage`; they demonstrate the real UI, quiz results, and progress screens without exposing any personal credentials.

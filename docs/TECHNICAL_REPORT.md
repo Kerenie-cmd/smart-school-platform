@@ -63,7 +63,8 @@ Revision materials are often scattered across notebooks, chat groups, and uncoor
 - `public/materials/` — 10 generated study guide PDFs.
 - `public/past-papers/` — folder reserved for genuine past paper PDFs.
 - `scripts/` — `generateStudyGuides.js` reproduces the PDF study guides from lesson data.
-- `docs/` — technical report, screenshot checklist, and oral assessment notes.
+- `docs/` — technical report (Markdown and PDF), screenshot checklist, and oral assessment notes.
+- `screenshots/` — 16 captured PNGs covering all main student and administrator screens plus a mobile view.
 
 ### 4.2 Data model
 Subjects contain topics; topics contain subtopics; lessons reference a `subjectId` and `topicId`. Materials and questions also reference subject/topic IDs, so filters and dynamic pages can join related records consistently.
