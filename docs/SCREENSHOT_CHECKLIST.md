@@ -48,4 +48,4 @@ Run `npm run dev`, open **http://localhost:3000**, and capture these screenshots
 16-mobile-view.png
 ```
 
-Embed the most important 8–10 screenshots in your 4–6 page technical report (homepage, dashboard, subjects, lesson, materials, quiz, results, progress, admin dashboard, mobile). Attach the rest as an appendix or portfolio folder.
+`docs/TECHNICAL_REPORT.pdf` is the 5-page report without screenshots. For your final submission, either insert the most important 8–10 screenshots into the report (homepage, dashboard, subjects, lesson, materials, quiz, results, progress, admin dashboard, mobile) using Word/Google Docs, or submit the PDF together with a `screenshots/` folder containing all 16 images.

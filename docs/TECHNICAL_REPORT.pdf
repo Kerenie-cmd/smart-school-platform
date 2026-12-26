@@ -1,0 +1,320 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R 7 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 8 0 R /F2 9 0 R /F3 10 0 R >> >> /Contents 11 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 8 0 R /F2 9 0 R /F3 10 0 R >> >> /Contents 12 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 8 0 R /F2 9 0 R /F3 10 0 R >> >> /Contents 13 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 8 0 R /F2 9 0 R /F3 10 0 R >> >> /Contents 14 0 R >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 8 0 R /F2 9 0 R /F3 10 0 R >> >> /Contents 15 0 R >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+11 0 obj
+<< /Length 3873 >>
+stream
+BT /F2 19 Tf 48 796 Td (Smart School Learning and National Examination) Tj ET
+BT /F2 19 Tf 48 769 Td (Revision Platform - Technical Report) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 733 m 547 733 l S
+0 0 0 RG
+BT /F1 9.5 Tf 48 719 Td (Student: Kerenie Ineza) Tj ET
+BT /F1 9.5 Tf 48 704.5 Td (Programme: Level 5 Software Development \(L5 SOD\)) Tj ET
+BT /F1 9.5 Tf 48 690 Td (Module: React Development with Next.js) Tj ET
+BT /F1 9.5 Tf 48 675.5 Td (Institution: World Mission High School) Tj ET
+BT /F1 9.5 Tf 48 661 Td (Year: 2026) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 639.5 m 547 639.5 l S
+0 0 0 RG
+BT /F2 13 Tf 48 618.5 Td (1. Introduction) Tj ET
+BT /F1 9.5 Tf 48 592.5 Td (Students at World Mission High School need a single place to revise general and technology) Tj ET
+BT /F1 9.5 Tf 48 578 Td (subjects, download study guides, practise questions, and prepare for national examinations.) Tj ET
+BT /F1 9.5 Tf 48 563.5 Td (This platform brings those activities together in one responsive web application.) Tj ET
+BT /F1 9.5 Tf 48 545 Td (The system was built with Next.js 16 \(App Router\), JavaScript, React 19, and) Tj ET
+BT /F1 9.5 Tf 48 530.5 Td (Tailwind CSS 4. It contains 10 subjects in 2 categories, 60 lessons, 10 downloadable PDF) Tj ET
+BT /F1 9.5 Tf 48 516 Td (study guides, 26 original practice questions, an auto-marked timed quiz, progress tracking,) Tj ET
+BT /F1 9.5 Tf 48 501.5 Td (student accounts, and a restricted administrator area for uploading genuine past papers and) Tj ET
+BT /F1 9.5 Tf 48 487 Td (study notes.) Tj ET
+BT /F1 9.5 Tf 48 468.5 Td (The application is delivered as a complete Git repository with documented setup instructions,) Tj ET
+BT /F1 9.5 Tf 48 454 Td (reproducible PDF generators, and a clean commit history.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 432.5 m 547 432.5 l S
+0 0 0 RG
+BT /F2 13 Tf 48 411.5 Td (2. Problem Statement and Objectives) Tj ET
+BT /F2 10.5 Tf 48 382.5 Td (Problem) Tj ET
+BT /F1 9.5 Tf 48 366 Td (Revision materials are often scattered across notebooks, chat groups, and uncoordinated files.) Tj ET
+BT /F1 9.5 Tf 48 351.5 Td (Students have limited structured practice with instant feedback, and teachers lack a simple) Tj ET
+BT /F1 9.5 Tf 48 337 Td (way to publish authentic past papers and notes to a shared platform.) Tj ET
+BT /F2 10.5 Tf 48 315.5 Td (Objectives) Tj ET
+BT /F1 9.5 Tf 54 299 Td (1. Organise 10 subjects into General Education and Technology categories.) Tj ET
+BT /F1 9.5 Tf 54 285.5 Td (2. Provide multiple structured lessons per subject with notes, examples, and exercises.) Tj ET
+BT /F1 9.5 Tf 54 272 Td (3. Offer downloadable PDF study guides for every subject.) Tj ET
+BT /F1 9.5 Tf 54 258.5 Td (4. Provide a genuine past-papers section that never presents invented papers as official.) Tj ET
+BT /F1 9.5 Tf 54 245 Td (5. Create at least 10 original practice questions for two subjects and auto-mark quizzes) Tj ET
+BT /F1 9.5 Tf 68 231.5 Td (using \(correct / total\) x 100.) Tj ET
+BT /F1 9.5 Tf 54 218 Td (6. Implement student registration, login, dashboard, and progress tracking.) Tj ET
+BT /F1 9.5 Tf 54 204.5 Td (7. Implement a role-restricted administrator area to upload/delete papers and notes and) Tj ET
+BT /F1 9.5 Tf 68 191 Td (manage student accounts.) Tj ET
+BT /F1 9.5 Tf 54 177.5 Td (8. Apply responsive design, search/filtering, loading and error states, dynamic routes, and) Tj ET
+BT /F1 9.5 Tf 68 164 Td (both Server and Client Components.) Tj ET
+BT /F1 9.5 Tf 54 150.5 Td (9. Version the project with meaningful Git commits and document it for handover.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 130 m 547 130 l S
+0 0 0 RG
+BT /F2 13 Tf 48 109 Td (3. Technology Choices) Tj ET
+BT /F1 8.5 Tf 52 83 Td (Technology | Reason for choosing it) Tj ET
+0.4 0.4 0.45 rg
+BT /F1 8 Tf 48 32 Td (World Mission High School | L5 Software Development | 2026) Tj ET
+BT /F1 8 Tf 505 32 Td (Page 1 of 5) Tj ET
+0 0 0 rg
+endstream
+endobj
+12 0 obj
+<< /Length 4869 >>
+stream
+0.35 0.35 0.4 rg
+BT /F1 8 Tf 48 808 Td (Smart School Platform - Technical Report) Tj ET
+0.75 w 0.85 0.87 0.9 RG 48 800 m 547 800 l S
+0 0 0 rg
+BT /F1 8.5 Tf 52 796 Td (Next.js App Router | File-based routing, dynamic routes \([id]\), Server/Client Component model,) Tj ET
+BT /F1 8.5 Tf 52 783.5 Td (and production build support.) Tj ET
+BT /F1 8.5 Tf 52 771 Td (JavaScript \(no TypeScript\) | Meets assessment requirements and keeps the code approachable for) Tj ET
+BT /F1 8.5 Tf 52 758.5 Td (L5 learners.) Tj ET
+BT /F1 8.5 Tf 52 746 Td (React 19 hooks | useState and useEffect manage forms, filters, timers, and browser storage.) Tj ET
+BT /F1 8.5 Tf 52 733.5 Td (Tailwind CSS 4 | Utility classes enable consistent, responsive layouts without separate CSS) Tj ET
+BT /F1 8.5 Tf 52 721 Td (files per page.) Tj ET
+BT /F1 8.5 Tf 52 708.5 Td (lucide-react | Lightweight icon set for navigation, stats, and actions.) Tj ET
+BT /F1 8.5 Tf 52 696 Td (localStorage | Allows accounts, quiz results, progress, and admin uploads to persist without a) Tj ET
+BT /F1 8.5 Tf 52 683.5 Td (backend server.) Tj ET
+BT /F1 8.5 Tf 52 671 Td (Web Crypto API | Hashes passwords with SHA-256 before storage so plaintext passwords are not) Tj ET
+BT /F1 8.5 Tf 52 658.5 Td (saved.) Tj ET
+BT /F1 8.5 Tf 52 646 Td (Git / GitHub | Version control, staged commit history, and teacher access via repository) Tj ET
+BT /F1 8.5 Tf 52 633.5 Td (collaboration.) Tj ET
+BT /F1 9.5 Tf 48 617 Td (Security caveat: browser localStorage and client-side role checks are suitable for an) Tj ET
+BT /F1 9.5 Tf 48 602.5 Td (academic prototype only. A live school deployment would require server-side authentication,) Tj ET
+BT /F1 9.5 Tf 48 588 Td (HTTP-only cookies, database-backed role checks, and secure server/cloud file storage. This) Tj ET
+BT /F1 9.5 Tf 48 573.5 Td (limitation is stated openly in README.md and discussed in Section 8.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 552 m 547 552 l S
+0 0 0 RG
+BT /F2 13 Tf 48 531 Td (4. System Design and Architecture) Tj ET
+BT /F2 10.5 Tf 48 502 Td (4.1 Folder structure) Tj ET
+BT /F1 9.5 Tf 54 485.5 Td (- app/ - routes and pages \(homepage, auth, dashboard, subjects, lessons, materials, past) Tj ET
+BT /F1 9.5 Tf 68 472 Td (papers, practice, quiz, results, progress, admin\).) Tj ET
+BT /F1 9.5 Tf 54 458.5 Td (- components/ - reusable UI: Navbar, Footer, SubjectCard, LessonCard,) Tj ET
+BT /F1 9.5 Tf 68 445 Td (ProgressBar, SearchBar, QuizQuestion, SubjectContent.) Tj ET
+BT /F1 9.5 Tf 54 431.5 Td (- data/ - structured content: subjects.js, lessons.js, materials.js,) Tj ET
+BT /F1 9.5 Tf 68 418 Td (questions.js, pastPapers.js.) Tj ET
+BT /F1 9.5 Tf 54 404.5 Td (- lib/ - storage.js \(safe localStorage wrappers\), authUtils.js \(hashing and) Tj ET
+BT /F1 9.5 Tf 68 391 Td (validation\), quizUtils.js \(marking formula and timer formatting\).) Tj ET
+BT /F1 9.5 Tf 54 377.5 Td (- public/materials/ - 10 generated study guide PDFs.) Tj ET
+BT /F1 9.5 Tf 54 364 Td (- public/past-papers/ - folder reserved for genuine past paper PDFs.) Tj ET
+BT /F1 9.5 Tf 54 350.5 Td (- scripts/ - generateStudyGuides.js reproduces the PDF study guides from lesson data.) Tj ET
+BT /F1 9.5 Tf 54 337 Td (- docs/ - technical report, screenshot checklist, and oral assessment notes.) Tj ET
+BT /F2 10.5 Tf 48 316.5 Td (4.2 Data model) Tj ET
+BT /F1 9.5 Tf 48 300 Td (Subjects contain topics; topics contain subtopics; lessons reference a subjectId and) Tj ET
+BT /F1 9.5 Tf 48 285.5 Td (topicId. Materials and questions also reference subject/topic IDs, so filters and dynamic) Tj ET
+BT /F1 9.5 Tf 48 271 Td (pages can join related records consistently.) Tj ET
+BT /F1 9.5 Tf 48 252.5 Td (Past papers follow a documented schema \(id, subjectId, year, examType, title,) Tj ET
+BT /F1 9.5 Tf 48 238 Td (paperUrl, optional markingGuideUrl, notes, official\). The pastPapers array starts) Tj ET
+BT /F1 9.5 Tf 48 223.5 Td (empty because no official papers were supplied; the admin dashboard lets an administrator add) Tj ET
+BT /F1 9.5 Tf 48 209 Td (genuine PDFs at runtime.) Tj ET
+BT /F2 10.5 Tf 48 187.5 Td (4.3 Rendering strategy) Tj ET
+BT /F1 9.5 Tf 48 171 Td (Pages that only display static content are Server Components by default. Pages that need) Tj ET
+BT /F1 9.5 Tf 48 156.5 Td (state, event handlers, or browser storage start with "use client". Suspense wraps) Tj ET
+BT /F1 9.5 Tf 48 142 Td (components using useSearchParams\(\) so Next.js prerendering succeeds. Browser reads are) Tj ET
+BT /F1 9.5 Tf 48 127.5 Td (deferred with setTimeout\(..., 0\) inside effects to avoid hydration mismatches and) Tj ET
+BT /F1 9.5 Tf 48 113 Td (react-hooks/set-state-in-effect lint errors.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 91.5 m 547 91.5 l S
+0 0 0 RG
+0.4 0.4 0.45 rg
+BT /F1 8 Tf 48 32 Td (World Mission High School | L5 Software Development | 2026) Tj ET
+BT /F1 8 Tf 505 32 Td (Page 2 of 5) Tj ET
+0 0 0 rg
+endstream
+endobj
+13 0 obj
+<< /Length 4550 >>
+stream
+0.35 0.35 0.4 rg
+BT /F1 8 Tf 48 808 Td (Smart School Platform - Technical Report) Tj ET
+0.75 w 0.85 0.87 0.9 RG 48 800 m 547 800 l S
+0 0 0 rg
+BT /F2 13 Tf 48 789 Td (5. Implemented Features) Tj ET
+BT /F2 10.5 Tf 48 760 Td (5.1 Learning content) Tj ET
+BT /F1 9.5 Tf 48 743.5 Td (The homepage presents platform statistics, features, and a subject preview. /subjects) Tj ET
+BT /F1 9.5 Tf 48 729 Td (supports search and category filtering. /subjects/[id] shows topics and lessons for a) Tj ET
+BT /F1 9.5 Tf 48 714.5 Td (subject. /lessons/[id] renders notes, a worked example, an exercise, and a "Mark lesson) Tj ET
+BT /F1 9.5 Tf 48 700 Td (complete" button that updates progress in localStorage.) Tj ET
+BT /F2 10.5 Tf 48 678.5 Td (5.2 Materials and past papers) Tj ET
+BT /F1 9.5 Tf 48 662 Td (/materials lists 10 study guide PDFs plus administrator-uploaded notes, with search and) Tj ET
+BT /F1 9.5 Tf 48 647.5 Td (subject/topic filters and an in-app PDF preview modal. /past-papers merges the code-defined) Tj ET
+BT /F1 9.5 Tf 48 633 Td (list with admin-uploaded papers, groups them by year, supports filters, and provides PDF) Tj ET
+BT /F1 9.5 Tf 48 618.5 Td (viewing, downloading, and marking guide links.) Tj ET
+BT /F1 9.5 Tf 48 600 Td (An Authenticity notice states that only genuine papers from the school or official) Tj ET
+BT /F1 9.5 Tf 48 585.5 Td (examination body may be published; no generated questions are presented as official exam) Tj ET
+BT /F1 9.5 Tf 48 571 Td (papers.) Tj ET
+BT /F2 10.5 Tf 48 549.5 Td (5.3 Practice, quiz, and results) Tj ET
+BT /F1 9.5 Tf 48 533 Td (data/questions.js holds 26 original MCQs with four options, difficulty, topic, and an) Tj ET
+BT /F1 9.5 Tf 48 518.5 Td (explanation. React Development and Python Programming each have 10 questions; Mathematics and) Tj ET
+BT /F1 9.5 Tf 48 504 Td (Physics have 3 additional questions each.) Tj ET
+BT /F1 9.5 Tf 48 485.5 Td (/practice lets students answer filtered questions with immediate feedback. /quiz builds a) Tj ET
+BT /F1 9.5 Tf 48 471 Td (quiz \(subject/topic/difficulty filters\), shows one question at a time with a navigation grid) Tj ET
+BT /F1 9.5 Tf 48 456.5 Td (and countdown timer, and asks for confirmation before submission. calculateResults\(\) in) Tj ET
+BT /F1 9.5 Tf 48 442 Td (lib/quizUtils.js applies the required formula:) Tj ET
+BT /F3 8.5 Tf 58 421.5 Td (score = \(correct / total\) x 100) Tj ET
+BT /F1 9.5 Tf 48 405 Td (/results stores each attempt and displays a full review of selected answers, correct) Tj ET
+BT /F1 9.5 Tf 48 390.5 Td (answers, and explanations.) Tj ET
+BT /F2 10.5 Tf 48 369 Td (5.4 Authentication, dashboard, and progress) Tj ET
+BT /F1 9.5 Tf 48 352.5 Td (/register validates name, email, and password, then hashes the password with SHA-256 via) Tj ET
+BT /F1 9.5 Tf 48 338 Td (window.crypto.subtle. /login verifies credentials and redirects students to /dashboard) Tj ET
+BT /F1 9.5 Tf 48 323.5 Td (or administrators to /admin/dashboard.) Tj ET
+BT /F1 9.5 Tf 48 305 Td (/dashboard shows statistics, recent activity, recommended lessons, and completed lessons.) Tj ET
+BT /F1 9.5 Tf 48 290.5 Td (/progress calculates per-subject progress bars, quiz averages, quiz history, and subjects) Tj ET
+BT /F1 9.5 Tf 48 276 Td (needing more practice.) Tj ET
+BT /F2 10.5 Tf 48 254.5 Td (5.5 Administrator area) Tj ET
+BT /F1 9.5 Tf 48 238 Td (Admin creation at /admin/setup requires the setup code WMHS-ADMIN-2026. /admin/dashboard) Tj ET
+BT /F1 9.5 Tf 48 223.5 Td (checks currentUser.role === "admin" and redirects everyone else to /login.) Tj ET
+BT /F1 9.5 Tf 48 205 Td (The admin has three tabs:) Tj ET
+BT /F1 9.5 Tf 54 190.5 Td (1. Add Past Paper - subject, year, title, exam type, notes, paper PDF, optional marking) Tj ET
+BT /F1 9.5 Tf 68 177 Td (guide PDF, authenticity checkbox.) Tj ET
+BT /F1 9.5 Tf 54 163.5 Td (2. Add Study Note / Material - subject, topic, title, description, PDF.) Tj ET
+BT /F1 9.5 Tf 54 150 Td (3. Manage Students - table of registered students with confirmed account deletion.) Tj ET
+BT /F1 9.5 Tf 48 132.5 Td (PDFs up to 1 MB are read with FileReader as Data URLs and stored in) Tj ET
+BT /F1 9.5 Tf 48 118 Td (smartSchooladminPapers / smartSchooladminMaterials, then merged into /past-papers and) Tj ET
+BT /F1 9.5 Tf 48 103.5 Td (/materials. The admin navigation link is hidden from students.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 82 m 547 82 l S
+0 0 0 RG
+0.4 0.4 0.45 rg
+BT /F1 8 Tf 48 32 Td (World Mission High School | L5 Software Development | 2026) Tj ET
+BT /F1 8 Tf 505 32 Td (Page 3 of 5) Tj ET
+0 0 0 rg
+endstream
+endobj
+14 0 obj
+<< /Length 4839 >>
+stream
+0.35 0.35 0.4 rg
+BT /F1 8 Tf 48 808 Td (Smart School Platform - Technical Report) Tj ET
+0.75 w 0.85 0.87 0.9 RG 48 800 m 547 800 l S
+0 0 0 rg
+BT /F2 13 Tf 48 789 Td (6. Testing and Verification) Tj ET
+BT /F1 8.5 Tf 52 763 Td (Check | Result) Tj ET
+BT /F1 8.5 Tf 52 750.5 Td (npm run lint \(ESLint\) | Passes with no errors or warnings.) Tj ET
+BT /F1 8.5 Tf 52 738 Td (npm run build \(production build\) | Passes; 28 routes generated.) Tj ET
+BT /F1 8.5 Tf 52 725.5 Td (HTTP 200 on key routes \(/, /login, /register, /dashboard, /subjects, /materials,) Tj ET
+BT /F1 8.5 Tf 52 713 Td (/past-papers, /practice, /quiz, /results, /progress, /admin/setup,) Tj ET
+BT /F1 8.5 Tf 52 700.5 Td (/admin/dashboard\) | Verified on the local dev server.) Tj ET
+BT /F1 8.5 Tf 52 688 Td (Student registration, login, logout, and persistence | Verified manually.) Tj ET
+BT /F1 8.5 Tf 52 675.5 Td (Quiz scoring \(correct / total\) x 100, saved results, and answer review | Verified manually.) Tj ET
+BT /F1 8.5 Tf 52 663 Td (Progress bars, quiz averages, completed lessons | Verified manually.) Tj ET
+BT /F1 8.5 Tf 52 650.5 Td (Admin setup code, role redirect, PDF uploads, deletion of papers/notes/students | Verified) Tj ET
+BT /F1 8.5 Tf 52 638 Td (manually.) Tj ET
+BT /F1 8.5 Tf 52 625.5 Td (Controlled/uncontrolled form warning when switching admin tabs | Fixed by giving each form a) Tj ET
+BT /F1 8.5 Tf 52 613 Td (unique React key.) Tj ET
+BT /F1 9.5 Tf 48 596.5 Td (Errors resolved during development:) Tj ET
+BT /F1 9.5 Tf 54 582 Td (- Next.js prerender error caused by new Date\(\).getFullYear\(\) in the Footer -> replaced) Tj ET
+BT /F1 9.5 Tf 68 568.5 Td (with a fixed CURRENTYEAR = 2026.) Tj ET
+BT /F1 9.5 Tf 54 555 Td (- usePathname\(\) / useSearchParams\(\) outside <Suspense> -> added <Suspense>) Tj ET
+BT /F1 9.5 Tf 68 541.5 Td (boundaries in app/layout.js and relevant pages.) Tj ET
+BT /F1 9.5 Tf 54 528 Td (- ESLint react-hooks/set-state-in-effect, react-hooks/purity, react-hooks/refs ->) Tj ET
+BT /F1 9.5 Tf 68 514.5 Td (deferred localStorage reads with setTimeout\(..., 0\) and moved a ref assignment into) Tj ET
+BT /F1 9.5 Tf 68 501 Td (useEffect.) Tj ET
+BT /F1 9.5 Tf 54 487.5 Td (- React "changing a controlled input to be uncontrolled" on admin tab switching -> added) Tj ET
+BT /F1 9.5 Tf 68 474 Td (key="paper-form" and key="note-form" so React mounts separate form subtrees.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 453.5 m 547 453.5 l S
+0 0 0 RG
+BT /F2 13 Tf 48 432.5 Td (7. Git and Documentation) Tj ET
+BT /F1 9.5 Tf 48 406.5 Td (The project is a standalone Git repository with 7 incremental commits:) Tj ET
+BT /F1 9.5 Tf 54 388 Td (1. Set up Next.js App Router project with Tailwind and shared layout) Tj ET
+BT /F1 9.5 Tf 54 374.5 Td (2. Add 10 subjects, 60 lessons, reusable components, and PDF study guides) Tj ET
+BT /F1 9.5 Tf 54 361 Td (3. Add authentication, student dashboard, and progress tracking) Tj ET
+BT /F1 9.5 Tf 54 347.5 Td (4. Add original questions, practice, timed quiz, auto-marking, and past papers page) Tj ET
+BT /F1 9.5 Tf 54 334 Td (5. Add restricted administrator area with PDF uploads and student management) Tj ET
+BT /F1 9.5 Tf 54 320.5 Td (6. Document setup, administrator access, security notes, and Git attributes) Tj ET
+BT /F1 9.5 Tf 54 307 Td (7. Include shared quiz marking utilities and update project structure) Tj ET
+BT /F1 9.5 Tf 48 289.5 Td (README.md documents installation, accounts, the administrator setup code, folder structure,) Tj ET
+BT /F1 9.5 Tf 48 275 Td (troubleshooting, and security notes. docs/SCREENSHOTCHECKLIST.md lists the screenshots to) Tj ET
+BT /F1 9.5 Tf 48 260.5 Td (capture for the assessment portfolio.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 239 m 547 239 l S
+0 0 0 RG
+BT /F2 13 Tf 48 218 Td (8. Limitations and Future Improvements) Tj ET
+BT /F1 9.5 Tf 54 192 Td (1. Authentication is browser-only. localStorage is shared per browser/device and can) Tj ET
+BT /F1 9.5 Tf 68 178.5 Td (be cleared or edited by the user. A production version should use a backend database,) Tj ET
+BT /F1 9.5 Tf 68 165 Td (salted password hashing \(for example bcrypt/Argon2\), and HTTP-only session cookies with) Tj ET
+BT /F1 9.5 Tf 68 151.5 Td (server-side role checks.) Tj ET
+BT /F1 9.5 Tf 54 138 Td (2. File uploads are limited to 1 MB because PDFs are converted to Data URLs in) Tj ET
+BT /F1 9.5 Tf 68 124.5 Td (localStorage. A server/cloud object store would remove this limit and allow larger) Tj ET
+BT /F1 9.5 Tf 68 111 Td (papers.) Tj ET
+BT /F1 9.5 Tf 54 97.5 Td (3. Past paper catalogue starts empty until the school supplies genuine official PDFs.) Tj ET
+BT /F1 9.5 Tf 68 84 Td (This is intentional to protect academic integrity.) Tj ET
+0.4 0.4 0.45 rg
+BT /F1 8 Tf 48 32 Td (World Mission High School | L5 Software Development | 2026) Tj ET
+BT /F1 8 Tf 505 32 Td (Page 4 of 5) Tj ET
+0 0 0 rg
+endstream
+endobj
+15 0 obj
+<< /Length 1604 >>
+stream
+0.35 0.35 0.4 rg
+BT /F1 8 Tf 48 808 Td (Smart School Platform - Technical Report) Tj ET
+0.75 w 0.85 0.87 0.9 RG 48 800 m 547 800 l S
+0 0 0 rg
+BT /F1 9.5 Tf 54 796 Td (4. Content coverage: React and Python have 10 original questions each as required;) Tj ET
+BT /F1 9.5 Tf 68 782.5 Td (other subjects can be extended using the documented question format.) Tj ET
+BT /F1 9.5 Tf 54 769 Td (5. Future features: teacher analytics, downloadable progress certificates,) Tj ET
+BT /F1 9.5 Tf 68 755.5 Td (spaced-repetition reminders, and multi-language support.) Tj ET
+0.75 w 0.75 0.78 0.82 RG 48 735 m 547 735 l S
+0 0 0 RG
+BT /F2 13 Tf 48 714 Td (9. Conclusion) Tj ET
+BT /F1 9.5 Tf 48 688 Td (The Smart School Learning and National Examination Revision Platform meets the functional and) Tj ET
+BT /F1 9.5 Tf 48 673.5 Td (technical requirements of the Level 5 Software Development assessment. It combines structured) Tj ET
+BT /F1 9.5 Tf 48 659 Td (learning content, downloadable study guides, authentic past-paper publishing, original) Tj ET
+BT /F1 9.5 Tf 48 644.5 Td (practice questions, auto-marked quizzes, progress tracking, and role-based administration in) Tj ET
+BT /F1 9.5 Tf 48 630 Td (one responsive Next.js application.) Tj ET
+BT /F1 9.5 Tf 48 611.5 Td (The source code is clean, linted, production-buildable, documented, and committed in logical) Tj ET
+BT /F1 9.5 Tf 48 597 Td (stages, making it ready for teacher review and oral assessment.) Tj ET
+0.4 0.4 0.45 rg
+BT /F1 8 Tf 48 32 Td (World Mission High School | L5 Software Development | 2026) Tj ET
+BT /F1 8 Tf 505 32 Td (Page 5 of 5) Tj ET
+0 0 0 rg
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000139 00000 n 
+0000000287 00000 n 
+0000000435 00000 n 
+0000000583 00000 n 
+0000000731 00000 n 
+0000000879 00000 n 
+0000000949 00000 n 
+0000001024 00000 n 
+0000001093 00000 n 
+0000005018 00000 n 
+0000009939 00000 n 
+0000014541 00000 n 
+0000019432 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+21088
+%%EOF
