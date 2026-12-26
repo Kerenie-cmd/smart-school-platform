@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1543 >>
+stream
+BT /F2 18 Tf 48 790 Td (SMART SCHOOL - STUDY GUIDE) Tj ET
+BT /F2 13 Tf 48 762 Td (Python Programming \(PY\)) Tj ET
+BT /F1 9 Tf 48 743 Td (World Mission High School | L5 SOD Revision Platform) Tj ET
+BT /F1 8 Tf 48 728 Td (Original revision notes created for this platform \(not an official exam paper\).) Tj ET
+BT /F2 12 Tf 48 704 Td (Learning Objectives) Tj ET
+BT /F1 10 Tf 56 686 Td (- Use variables, conditions, and loops) Tj ET
+BT /F1 10 Tf 56 670 Td (- Write reusable functions and work with collections) Tj ET
+BT /F1 10 Tf 56 654 Td (- Apply classes and basic data analysis) Tj ET
+BT /F2 12 Tf 48 630 Td (Topics Covered) Tj ET
+BT /F1 9 Tf 56 612 Td (Variables | Conditionals | Loops | Functions | Lists | Dicts | Files | OOP | Data Analysis) Tj ET
+BT /F2 12 Tf 48 587 Td (Key Revision Notes) Tj ET
+BT /F1 10 Tf 56 569 Td (* Python uses indentation \(4 spaces\) to define code blocks.) Tj ET
+BT /F1 10 Tf 56 550 Td (* input\(\) returns a string; convert with int\(\) or float\(\) before calculating.) Tj ET
+BT /F1 10 Tf 56 531 Td (* if / elif / else branches run in order; for and while repeat tasks.) Tj ET
+BT /F1 10 Tf 56 512 Td (* Functions use def, parameters, and return; lists are mutable, tuples immutable.) Tj ET
+BT /F1 10 Tf 56 493 Td (* Dictionaries store key-value pairs; use with open\(...\) for safe file handling.) Tj ET
+BT /F1 10 Tf 56 474 Td (* Classes define attributes in __init__ and methods taking self.) Tj ET
+BT /F2 9 Tf 48 443 Td (Tip: Open the Smart School platform for full lessons, exercises, and quizzes.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1990
+%%EOF
