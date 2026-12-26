@@ -133,6 +133,7 @@ smart-school-platform/
 │   └── pastPapers.js              # Empty genuine-paper list + schema
 ├── lib/
 │   ├── authUtils.js               # SHA-256 hashing and validation
+│   ├── quizUtils.js               # Score formula, timer formatting, difficulty list
 │   └── storage.js                 # Safe localStorage helpers
 ├── public/
 │   ├── materials/                 # 10 generated study guide PDFs
