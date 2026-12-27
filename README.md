@@ -189,3 +189,10 @@ smart-school-platform/
 | Server and Client Components | Default Server Components; `"use client"` for interactive pages |
 | Responsive design | Tailwind CSS utility classes across all pages |
 | Git history and documentation | Git commits, `README.md`, technical report, screenshots |
+
+## Author
+- Name: [INEZA Kerenie]
+- Class: [L5 SOD A]
+- GitHub username: [Kerenie-cmd]
+- Repository: [https://github.com/Kerenie-cmd/smart-school-platform.git]
+- Time i added teacher:26th December 2026
